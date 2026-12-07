@@ -221,8 +221,8 @@ roboscript/
 ### First run
 
 ```bash
-git clone git@github.com:jordan-tiona/roboscript.git
-cd roboscript
+git clone git@github.com:jordan-tiona/roboscript-v1.git
+cd roboscript-v1
 corepack enable
 pnpm install
 
@@ -288,8 +288,8 @@ nothing in the codebase shells out or hardcodes POSIX paths.
 ### Running it
 
 ```powershell
-git clone git@github.com:jordan-tiona/roboscript.git
-cd roboscript
+git clone git@github.com:jordan-tiona/roboscript-v1.git
+cd roboscript-v1
 pnpm install
 
 pnpm db:up                                  # starts PostgreSQL in Docker
